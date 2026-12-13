@@ -93,8 +93,8 @@ What we do:
   service or shown stale data).
 
 What you should do: run the server yourself, on infrastructure you control, keep it updated, and
-prefer the iPhone app when you do not trust the host. Planned (not yet shipped): published bundle
-hashes per release and an optional locally-installed static client.
+prefer the iPhone app when you do not trust the host. An optional locally installed static client
+is planned.
 
 A malicious server can also **withhold or roll back** revisions or delete everything. Native
 devices that keep a persistent sync history detect some rollbacks through missing parents. The web

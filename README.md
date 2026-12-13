@@ -186,16 +186,8 @@ described in [SECURITY.md](SECURITY.md).
 
 ## Development
 
-```sh
-corepack enable && pnpm install
-pnpm -r build && pnpm -r test && pnpm lint
-pnpm exec playwright test e2e/vault.spec.ts                         # end-to-end story
-UI_ACCEPTANCE=1 pnpm exec playwright test e2e/ui-acceptance.spec.ts # UI gate (run separately)
-```
-
-Layout: `packages/protocol` (Apache-2.0, isomorphic codecs) · `apps/server` (Fastify, `node:sqlite`) ·
-`apps/web` (Preact, WebCrypto, hash-wasm) · `e2e` · `deploy`. See
-[CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and run `pnpm check`.
+See [CHANGELOG.md](CHANGELOG.md) for release history.
 
 ## License
 
