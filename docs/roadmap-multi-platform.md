@@ -44,9 +44,10 @@ companion? Items are ordered by priority. "Done" means shipped in web v2 (0.2.0,
 8. **Generated clients.** `docs/protocol/openapi.yaml` already describes every endpoint.
    Generate Swift and TypeScript clients in CI, so a protocol change breaks the build instead of
    an app. Write down a deprecation policy (for example, one minor release of overlap).
-9. **Reduce trust in server-delivered JavaScript.** Ship reproducible builds and publish bundle
-   hashes. Longer term, a signed desktop app or browser extension can carry the web client
-   itself, so a compromised server cannot change the code that handles keys.
+9. **Reduce trust in server-delivered JavaScript.** Releases include web bundle hashes.
+   Verify bit-for-bit reproducibility across machines. Longer term, a signed desktop app or
+   browser extension can carry the web client itself, so a compromised server cannot change
+   the code that handles keys.
 10. **Multiple vaults in the UI.** The server already supports them; the web opens only
     `vaults[0]`.
 11. **Per-device settings and hygiene**: rename devices, show the last sync per device, rate

@@ -21,10 +21,9 @@ deliberately high.
 ## Workflow
 
 ```sh
-corepack enable && pnpm install
-pnpm -r build && pnpm -r typecheck && pnpm lint
-pnpm -r test
-pnpm exec playwright test
+corepack enable && pnpm install --frozen-lockfile
+pnpm exec playwright install chromium
+pnpm check
 ```
 
 - Keep pull requests small and focused; include tests (write the failing test first for security or
